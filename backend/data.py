@@ -111,7 +111,7 @@ ROOM = {
     "no_answer_text": (
         "That one is not in the brain yet — this room answers the questions the deck can back "
         "with a number or a source, and makes no attempt to bluff the rest.\n\n"
-        "Put it to Sanshat directly and it will be answered properly: **sanshat@zeroto10teams.xyz**\n\n"
+        "Put it to Sanshat directly and it will be answered properly: **sanshat@zeroto10.in**\n\n"
         "In the meantime, the sharpest things in here are the moat, the human 15% at scale, "
         "and the use of funds."
     ),
@@ -223,9 +223,9 @@ SLIDES = [
         "featured": True,
         "feature_note": "The demand evidence, and its limits",
         "lines": [
-            "Mili Khare (dietician) — 28 tasks in 30 days across 3 client tiers; cut lead drop-offs and stabilised monthly revenue.",
-            "SurferSearcher (marketing agency) — repositioned toward US B2B SaaS; 13 outbound campaigns live in month one.",
-            "Dori (q-commerce) — idea validated through customer interviews and prior data; onboarding flows designed.",
+            "A coaching & ops client — 28 tasks in 30 days across 3 client tiers; cut lead drop-offs and stabilised monthly revenue.",
+            "A marketing ops client — repositioned toward US B2B SaaS; 13 outbound campaigns live in month one.",
+            "A q-commerce client — idea validated through customer interviews and prior data; onboarding flows designed.",
             "Internal dogfooding — ZeroTo10 ran its own TAM sizing, validation process and this deck through Allya.",
         ],
         "stats": [
@@ -573,7 +573,7 @@ ANSWERS = [
         "question": "Who is using it, and what happened?",
         "slide_id": "07",
         "aliases": "client customer user logo case study reference pilot",
-        "text": "- **Mili Khare** (dietician) — 28 tasks in 30 days across 3 client tiers; cut lead drop-offs and stabilised monthly revenue.\n- **SurferSearcher** (marketing agency) — repositioned toward US B2B SaaS clients; **13 outbound campaigns live in month one**.\n- **Dori** (q-commerce) — idea validated through customer interviews and prior data; onboarding flows designed.\n\nAnd internally: ZeroTo10 ran its own TAM sizing, its validation process and this deck through Allya. Dogfooding, labelled as such.",
+        "text": "- **A coaching & ops client** — 28 tasks in 30 days across 3 client tiers; cut lead drop-offs and stabilised monthly revenue.\n- **A marketing ops client** — repositioned toward US B2B SaaS clients; **13 outbound campaigns live in month one**.\n- **A q-commerce client** — idea validated through customer interviews and prior data; onboarding flows designed.\n\nAnd internally: ZeroTo10 ran its own TAM sizing, its validation process and this deck through Allya. Dogfooding, labelled as such.",
     },
     {
         "id": "t_wtp",
